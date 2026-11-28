@@ -85,5 +85,5 @@ Login ke halaman admin, pilih **Projects → Add project**, lalu isi judul, desk
 ## Kontak
 
 - Email: kharismaaulia682@gmail.com
-- GitHub: [kharismaa109](https://github.com/khrsmaaul)
+- GitHub: [khrsmaaul](https://github.com/khrsmaaul)
 - LinkedIn: [Kharisma Fitriatul Aulia](https://linkedin.com/in/kharisma-fitriatul-aulia-3a30aa295/)
