@@ -2,7 +2,6 @@
 
 Website portofolio pribadi yang dibuat dengan **Django** untuk menampilkan profil, skill, dan project. Daftar project dikelola lewat halaman admin, dan pengunjung bisa mengirim pesan lewat form kontak yang tersimpan di database.
 
-![Tampilan halaman utama](screenshot.png)
 
 ## Fitur
 
