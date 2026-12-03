@@ -114,7 +114,7 @@ STORAGES = {
     },
 }
 
-if os.environ.get("CLOUDINARY_CLOUD_NAME"):
+if os.environ.get("gnr6nwvu"):
     STORAGES["default"] = {
         "BACKEND": "cloudinary_storage.storage.MediaCloudinaryStorage",
     }
