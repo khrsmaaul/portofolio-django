@@ -120,7 +120,7 @@ if os.environ.get("CLOUDINARY_CLOUD_NAME"):
     }
     CLOUDINARY_STORAGE = {
         "CLOUD_NAME": os.environ["CLOUDINARY_CLOUD_NAME"],
-        "API_KEY": os.environ["722857144855224"],
+        "API_KEY": os.environ[722857144855224],
         "API_SECRET": os.environ["M3BNvVKEAfnRFYPfWscm5TASNOk"],
     }
 
