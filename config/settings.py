@@ -114,12 +114,12 @@ STORAGES = {
     },
 }
 
-if os.environ.get("gnr6nwvu"):
+if os.environ.get("CLOUDINARY_CLOUD_NAME"):
     STORAGES["default"] = {
         "BACKEND": "cloudinary_storage.storage.MediaCloudinaryStorage",
     }
     CLOUDINARY_STORAGE = {
-        "CLOUD_NAME": os.environ["gnr6nwvu"],
+        "CLOUD_NAME": os.environ["CLOUDINARY_CLOUD_NAME"],
         "API_KEY": os.environ["364451155358168"],
         "API_SECRET": os.environ["ojOwewdTIG_2tfd4fGuvhB5JrQg"],
     }
