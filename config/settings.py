@@ -27,6 +27,8 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'cloudinary_storage',
+    'cloudinary',
     'portfolio',
 ]
 
@@ -102,6 +104,25 @@ STATICFILES_DIRS = [BASE_DIR / 'static']
 
 MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR / 'media'
+
+STORAGES = {
+    "default": {
+        "BACKEND": "django.core.files.storage.FileSystemStorage",
+    },
+    "staticfiles": {
+        "BACKEND": "django.contrib.staticfiles.storage.StaticFilesStorage",
+    },
+}
+
+if os.environ.get("CLOUDINARY_CLOUD_NAME"):
+    STORAGES["default"] = {
+        "BACKEND": "cloudinary_storage.storage.MediaCloudinaryStorage",
+    }
+    CLOUDINARY_STORAGE = {
+        "CLOUD_NAME": os.environ["gnr6nwvu"],
+        "API_KEY": os.environ["364451155358168"],
+        "API_SECRET": os.environ["ojOwewdTIG_2tfd4fGuvhB5JrQg"],
+    }
 
 # Email
 EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
